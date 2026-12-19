@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>门店图文工作室 · 陶仙居</title>
+<link rel="stylesheet" href="studio.css">
+</head><body>
+<header><div class="wrap bar"><div class="identity"><span class="seal">陶</span><strong>陶仙居</strong><h1>门店图文工作室</h1></div>
+<div class="bar tools"><button id="status" onclick="retrySave()" aria-live="polite">正在读取…</button><button id="themeToggle">深色模式</button></div></div></header>
+<div role="status" id="note"></div>
+<main class="wrap">
+<aside>
+<h2>选择版面</h2>
+<div id="tabs"></div>
+<details id="ownMenu"><summary>菜单与价格 <span id="count"></span></summary><p>每行输入菜名和价格（元），用空格隔开。每页 18 道，最多 90 道。</p>
+<textarea id="priceSheet" aria-label="图文菜单价目表" rows="7"></textarea>
+<div class="bar"><button class="primary" onclick="setPrices()">应用价目表</button><button onclick="setPrices(true)">还原菜单</button></div></details>
+<hr>
+<div class="bar"><h2>编辑内容</h2><button class="link" onclick="resetPage()">还原本页</button></div>
+<div class="fields">
+<label>店名<input id="brand" value="陶仙居" maxlength="8" oninput="update()"></label>
+<label>标题<input id="headline" maxlength="9" oninput="update()"></label>
+<label>配色<select id="palette" aria-label="版面配色" onchange="setTheme()"><option value="">原始配色</option><option value="0">朱砂红</option><option value="1">松柏绿</option><option value="2">米纸白</option></select></label>
+</div>
+<label><div class="bar">文案 <button class="link" type="button" onclick="copyCaption(event)">复制文案</button></div><textarea aria-label="文案" id="caption" rows="2" maxlength="250" oninput="update()"></textarea></label>
+<div class="bar"><h2 id="slotState">配图</h2><button class="link" onclick="copyPrompt()">复制 Gemini 提示词</button></div>
+<input hidden type="file" accept="image/png,image/jpeg,image/webp" id="photoFile">
+<div class="actions"><button id="uploadPhoto" onclick="document.getElementById('photoFile').click()">添加图片</button><button id="roeView" hidden onclick="toggleRoe()">对比原图</button><button id="originalPhoto" hidden onclick="originalPhotoForPage()">恢复配图</button><button id="clearPhoto" onclick="removePhoto()">移除</button></div>
+<textarea id="promptField" rows="5" readonly hidden></textarea>
+<p>请使用原创、获授权的素材，避开人物肖像。成品自动标注 AI 生成。</p>
+</aside>
+<section>
+<div class="bar"><h2 id="viewTitle">招牌海报</h2><span id="size"></span></div>
+<div id="pages"></div>
+<div class="canvas"><div id="poster"></div></div>
+<div id="notice" role="alert"></div>
+<div class="actions"><button onclick="download()">下载 SVG</button><button onclick="png()">导出 PNG</button><button onclick="pack()" class="primary">全套打包</button></div>
+</section></main>
+<script src="theme.js"></script><script src="prompts.js"></script><script src="jszip.min.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,178 @@
+{
+  "brand": "陶仙居",
+  "prices": [
+    {
+      "name": "鱼籽炸酱面",
+      "price": 2200
+    },
+    {
+      "name": "红烧牛肉面",
+      "price": 2600
+    },
+    {
+      "name": "番茄鸡蛋面",
+      "price": 1600
+    },
+    {
+      "name": "红油拌面",
+      "price": 1500
+    },
+    {
+      "name": "拍黄瓜",
+      "price": 800
+    },
+    {
+      "name": "卤蛋",
+      "price": 300
+    },
+    {
+      "name": "酱牛肉",
+      "price": 1800
+    },
+    {
+      "name": "酸梅汤",
+      "price": 600
+    },
+    {
+      "name": "豆浆",
+      "price": 500
+    },
+    {
+      "name": "葱油拌面",
+      "price": 1400
+    },
+    {
+      "name": "香菇肉酱面",
+      "price": 1900
+    },
+    {
+      "name": "酸辣牛肉面",
+      "price": 2800
+    },
+    {
+      "name": "凉拌木耳",
+      "price": 900
+    },
+    {
+      "name": "花生米",
+      "price": 600
+    },
+    {
+      "name": "柠檬红茶",
+      "price": 700
+    },
+    {
+      "name": "脆皮烤肠",
+      "price": 500
+    },
+    {
+      "name": "香卤豆干",
+      "price": 400
+    },
+    {
+      "name": "海带丝",
+      "price": 600
+    },
+    {
+      "name": "煎荷包蛋",
+      "price": 400
+    },
+    {
+      "name": "香酥鸡排",
+      "price": 1200
+    },
+    {
+      "name": "雪菜肉丝面",
+      "price": 1800
+    },
+    {
+      "name": "麻辣鸡丝拌面",
+      "price": 2000
+    },
+    {
+      "name": "青菜豆腐汤面",
+      "price": 1500
+    },
+    {
+      "name": "桂花冰粉",
+      "price": 800
+    },
+    {
+      "name": "冰绿茶",
+      "price": 600
+    },
+    {
+      "name": "橙汁",
+      "price": 800
+    },
+    {
+      "name": "矿泉水",
+      "price": 300
+    }
+  ],
+  "jobs": [
+    {
+      "headline": "鱼籽炸酱面",
+      "caption": "拌开一碗热气，挑起满筷酱香。",
+      "palette": "",
+      "image": "dish-1.png",
+      "original": false
+    },
+    {
+      "headline": "今天吃哪碗",
+      "caption": "浓汤牛肉，还是酸甜番茄？",
+      "palette": "",
+      "image": "dish-2.png",
+      "original": false
+    },
+    {
+      "headline": "面馆食单",
+      "caption": "当日在售与价格，以店内为准。",
+      "palette": "",
+      "image": "dish-3.png",
+      "original": false
+    },
+    {
+      "headline": "过早，拌碗面",
+      "caption": "一碗面，从拌开的酱香开始。今天来陶仙居，看看四种面各有什么滋味。",
+      "palette": "",
+      "image": "dish-4.png",
+      "original": false
+    },
+    {
+      "headline": "鱼籽与炸酱",
+      "caption": "把酱拌匀，挑起裹满鱼籽的面。你习惯一上来就拌，还是先尝一口鱼籽？",
+      "palette": "",
+      "image": "dish-5.png",
+      "original": false
+    },
+    {
+      "headline": "牛肉慢慢炖",
+      "caption": "想喝一口热汤，就选红烧牛肉面。牛肉、青菜和面条，轮流来一口。",
+      "palette": "",
+      "image": "dish-6.png",
+      "original": false
+    },
+    {
+      "headline": "番茄遇上蛋",
+      "caption": "番茄的微酸遇上鸡蛋的柔软。今天想吃得清淡些，就从这一碗开始吧。",
+      "palette": "",
+      "image": "dish-7.png",
+      "original": false
+    },
+    {
+      "headline": "拌一筷红油",
+      "caption": "辣油裹着面条，花生碎添了脆香。喜欢辣味的朋友，记得从碗底往上翻。",
+      "palette": "",
+      "image": "dish-8.png",
+      "original": false
+    },
+    {
+      "headline": "留点胃口",
+      "caption": "面条之外，还可以配一碟拍黄瓜、一颗卤蛋。你心里的一碗好面，要配什么小菜？",
+      "palette": "",
+      "image": "dish-9.png",
+      "original": false
+    }
+  ]
+}
